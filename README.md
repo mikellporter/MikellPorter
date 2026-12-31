@@ -11,8 +11,8 @@ CompTIA Security+ certified | Self-taught through years of hands-on experience b
 
 | Skill                                         |  Project                   |
 |-----------------------------------------------|----------------------------|
-|  Active Directory                             | <a href="https://github.com/mikellporter/Active-Directory-Home-Lab/blob/main/README.md">AD DS Home Lab</a>|
-|  Technical Support                            | |
+|  Windows 11 AD Lab                            | <a href="https://github.com/mikellporter/Active-Directory-Home-Lab/blob/main/README.md">AD DS Home Lab</a>|
+|  Microsoft Entra ID                           | |
 |  Dion Training                                | <a href="https://github.com/mikellporter/Jason-Dion-CompTIA-Security-Plus-Labs/tree/main">Comptia Security Plus Labs<a/> |
 
 ## 📝 Notes
